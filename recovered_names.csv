@@ -1,0 +1,99 @@
+index,crc,path,size,confidence,evidence
+68,82734E31,ImagePackFiles\ImagesWifi.ipf,1948,confirmed,"IPF of 5 DS wireless icons; image 0 is named crc32(""wireless_on.bmp"") inside the pack"
+70,DAB98966,menus\AccomplishmentScreen.tbf,196792,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+72,2D56B3C5,menus\ChickenCoop.tbf,196648,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+74,C6FFF18B,menus\ClueBook.tbf,196792,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+76,BD5D1448,menus\Credits.tbf,196792,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+78,79473757,Menus\evidenceinventory.tbf,749768,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+80,ACC51DC5,menus\Failure.tbf,100536,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+82,7D884FA3,menus\Intro.tbf,393800,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+84,FE905779,menus\LoadGame.tbf,424312,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+86,B1BAFA7A,menus\MainGame.tbf,268440,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+88,3241278D,menus\MainMenu.tbf,198856,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+90,1F2BC91D,menus\Map.tbf,1282280,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+92,BDE9F9EE,Menus\mysteryending1.tbf,297176,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+94,FA49833E,Menus\mysteryending2.tbf,198856,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+96,C729AA8E,Menus\mysteryending3.tbf,297176,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+98,7509769E,Menus\mysteryending4.tbf,395496,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+100,48695F2E,Menus\mysteryending5.tbf,297176,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+102,0FC925FE,Menus\mysteryending6.tbf,198856,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+104,83A42A44,menus\OptionsMenu.tbf,200488,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+106,73005587,Menus\questionkeyboard.tbf,196648,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+108,314C433A,Menus\questionmultiplechoice.tbf,590200,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+110,D90315A2,menus\ScoreSheet.tbf,196792,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+112,280CECC0,menus\SlotMenu.tbf,268584,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+114,E5870A54,Menus\spendmoney.tbf,291304,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+116,B7605CBA,Menus\spendmoney_05.tbf,198856,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+118,ACCD57CA,Menus\spendmoney_100.tbf,198856,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+120,0A6911FA,Menus\spendmoney_1000.tbf,198856,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+122,7C3C8F1F,Menus\spendmoney_15.tbf,198856,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+124,FAA8FDB1,Menus\spendmoney_25.tbf,198856,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+126,CDE8DCE4,Menus\spendmoney_250.tbf,198856,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+128,2F4D4279,Menus\spendmoney_50.tbf,198856,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+130,588273D9,Menus\spendmoney_500.tbf,198856,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+132,CF1D62F0,Menus\spendmoney_700.tbf,198856,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+134,1BC32979,Menus\titlescreen_mystery1.tbf,196792,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+136,5C6353A9,Menus\titlescreen_mystery2.tbf,196792,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+138,61037A19,Menus\titlescreen_mystery3.tbf,196792,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+140,D323A609,Menus\titlescreen_mystery4.tbf,196792,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+142,EE438FB9,Menus\titlescreen_mystery5.tbf,196792,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+144,A9E3F569,Menus\titlescreen_mystery6.tbf,196792,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+146,2CF0A175,menus\Trunk.tbf,233688,confirmed,follows menus\<same name>.sdf in the sorted table; all 39 menus have one; 256x192 16-bit screen data
+148,19904C46,musics\00.sample,1540,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+150,D53A4CD8,musics\01.sample,1716,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+152,5BB54B3B,musics\02.sample,3420,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+154,971F4BA5,musics\03.sample,1976,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+156,9DDA42BC,musics\04.sample,11324,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+158,51704222,musics\05.sample,11668,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+160,DFFF45C1,musics\06.sample,13132,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+162,1355455F,musics\07.sample,9112,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+164,CA7557F3,musics\08.sample,2204,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+166,06DF576D,musics\09.sample,10220,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+168,0EEB5805,musics\10.sample,12984,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+170,C241589B,musics\11.sample,9900,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+172,4CCE5F78,musics\12.sample,6352,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+173,80645FE6,musics\13.sample,11328,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+174,8AA156FF,musics\14.sample,16860,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+175,460B5661,musics\15.sample,8816,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+176,C8845182,musics\16.sample,9048,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+177,042E511C,musics\17.sample,6784,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+178,DD0E43B0,musics\18.sample,8580,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+179,11A4432E,musics\19.sample,7596,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+180,376664C0,musics\20.sample,15252,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+181,FBCC645E,musics\21.sample,13052,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+182,754363BD,musics\22.sample,11320,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+183,B9E96323,musics\23.sample,4116,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+184,B32C6A3A,musics\24.sample,3196,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+185,7F866AA4,musics\25.sample,2524,confirmed,"music player sets folder Musics\ and loads ""%02d.sample"" (FUN_0206c00c, FUN_02071488); 00-25 in sequence"
+218,FA8FA3F1,Scripts\Scripts_Bedroom_Mys1.lua,484,confirmed,"area loader builds Scripts\Scripts_<Area>_Mys<N>.lua; Music.lua lists an area ""Bedroom""; traps lead to Hallway Entry07 like both later bedrooms"
+219,BD2FD921,Scripts\Scripts_Bedroom_Mys2.lua,204,confirmed,"area loader builds Scripts\Scripts_<Area>_Mys<N>.lua; Music.lua lists an area ""Bedroom""; traps lead to Hallway Entry07 like both later bedrooms"
+220,804FF091,Scripts\Scripts_Bedroom_Mys3.lua,484,confirmed,"area loader builds Scripts\Scripts_<Area>_Mys<N>.lua; Music.lua lists an area ""Bedroom""; traps lead to Hallway Entry07 like both later bedrooms"
+221,326F2C81,Scripts\Scripts_Bedroom_Mys4.lua,204,confirmed,"area loader builds Scripts\Scripts_<Area>_Mys<N>.lua; Music.lua lists an area ""Bedroom""; traps lead to Hallway Entry07 like both later bedrooms"
+222,0F0F0531,Scripts\Scripts_Bedroom_Mys5.lua,204,confirmed,"area loader builds Scripts\Scripts_<Area>_Mys<N>.lua; Music.lua lists an area ""Bedroom""; traps lead to Hallway Entry07 like both later bedrooms"
+223,48AF7FE1,Scripts\Scripts_Bedroom_Mys6.lua,204,confirmed,"area loader builds Scripts\Scripts_<Area>_Mys<N>.lua; Music.lua lists an area ""Bedroom""; traps lead to Hallway Entry07 like both later bedrooms"
+368,18F809B2,Scripts\Scripts_TestScript.lua,278,probable,"only a test stub (DiffChick_OnTap, no dialogue exists); name rests on the CRC and sort order"
+445,901E0B68,actors\chicken\chicken_peck.dss,14836,confirmed,chicken model whose head bone pecks; not used by chicken.lua
+455,6A2562C6,actors\doorman\TicketTaker_Clothes.dstex,16583,confirmed,Actors\doorman.lua uses TicketTaker_stand.dss; textures named by the model; walk = walk cycle
+456,266572E2,actors\doorman\TicketTaker_HeadHair.dstex,4317,confirmed,Actors\doorman.lua uses TicketTaker_stand.dss; textures named by the model; walk = walk cycle
+457,FEC915E6,actors\doorman\TicketTaker_stand.dss,58499,confirmed,Actors\doorman.lua uses TicketTaker_stand.dss; textures named by the model; walk = walk cycle
+458,5B91F529,actors\doorman\TicketTaker_walk.dss,57043,confirmed,Actors\doorman.lua uses TicketTaker_stand.dss; textures named by the model; walk = walk cycle
+566,2DA06580,actors\kitoveralls\kitoveralls_walkbackwards.dss,62988,confirmed,same animation family as the other Kit outfits; not used by kitoveralls.lua
+690,CAAC05EF,actors\willpicking\Will_Clothes.dstex,16795,confirmed,Actors\willpicking.lua uses Will_picking.dss; textures named by the model
+691,647763E9,actors\willpicking\Will_HeadHair.dstex,16641,confirmed,Actors\willpicking.lua uses Will_picking.dss; textures named by the model
+692,9B6F485E,actors\willpicking\Will_picking.dss,58874,confirmed,Actors\willpicking.lua uses Will_picking.dss; textures named by the model
+860,CE6530AC,areas\bedroom_charlies\hallway_entry07-01-resised.dstex,2149,probable,"unused hallway view; same name in both bedrooms (both lead to Hallway Entry07); ""resised"" = artist misspelling, found by reading every CRC solution for prefix hallway_entry07-01"
+861,DF185AD5,areas\bedroom_charlies\hallway_entry07-02-resised.dstex,4199,probable,"unused hallway view; same name in both bedrooms (both lead to Hallway Entry07); ""resised"" = artist misspelling, found by reading every CRC solution for prefix hallway_entry07-01"
+894,E4249828,areas\bedroom_nurses\hallway_entry07-01-resised.dstex,2149,probable,"unused hallway view; same name in both bedrooms (both lead to Hallway Entry07); ""resised"" = artist misspelling, found by reading every CRC solution for prefix hallway_entry07-01"
+895,F559F251,areas\bedroom_nurses\hallway_entry07-02-resised.dstex,4199,probable,"unused hallway view; same name in both bedrooms (both lead to Hallway Entry07); ""resised"" = artist misspelling, found by reading every CRC solution for prefix hallway_entry07-01"
+1120,641DBECD,areas\diningroom\livingroom-backdrop.dstex,8247,confirmed,unused pre-rendered view of another room; name follows the <area>_entry<NN> family and the room it shows
+1121,D0ACA59E,areas\diningroom\livingroom-backdrop02.dstex,4147,confirmed,unused pre-rendered view of another room; name follows the <area>_entry<NN> family and the room it shows
+1380,875BCAF8,areas\hallway\bedroom_charlies_entry01.dstex,2087,confirmed,unused pre-rendered view of another room; name follows the <area>_entry<NN> family and the room it shows
+1381,34C1E08A,areas\hallway\bedroom_nurses_entry01.dstex,2087,confirmed,unused pre-rendered view of another room; name follows the <area>_entry<NN> family and the room it shows
+1382,5B5D98BB,areas\hallway\bedroom_stirling_entry01.dstex,2087,confirmed,unused pre-rendered view of another room; name follows the <area>_entry<NN> family and the room it shows
+1396,3218C056,areas\hallway\diningroomrender.dstex,4135,confirmed,unused pre-rendered view of another room; name follows the <area>_entry<NN> family and the room it shows
+1397,66EB3475,areas\hallway\diningroom_entry02.dstex,2087,confirmed,unused pre-rendered view of another room; name follows the <area>_entry<NN> family and the room it shows
+1421,977F1E99,areas\hallway\livingroom_projectors.dstex,8231,confirmed,unused pre-rendered view of another room; name follows the <area>_entry<NN> family and the room it shows
+1443,91241577,areas\hallway\sleepingporch_entry01.dstex,2087,confirmed,unused pre-rendered view of another room; name follows the <area>_entry<NN> family and the room it shows
+1540,61A064B5,areas\livingroom\hallway_entry.dstex,16519,confirmed,unused pre-rendered view of another room; name follows the <area>_entry<NN> family and the room it shows
+1943,A96916AE,areas\sleepingporch\fanlight.dstex,523,confirmed,unused texture of a half-round fan window
+1948,5B9523CC,areas\sleepingporch\hallway_entry05b-01.dstex,4179,confirmed,unused pre-rendered view of another room; name follows the <area>_entry<NN> family and the room it shows

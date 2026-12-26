@@ -1,0 +1,23 @@
+# Made by the add-on and build_blender_addon.py
+/output/
+
+# Files of the original game, and what is made from them, never belong into this repository.
+gamedata/
+unpacked/
+_manifest.csv
+*.nds
+*.srl
+*.pak
+*.sav
+*.dss
+*.dstex
+
+# Left behind by programs
+__pycache__/
+*.blend*
+*.orig
+*.bak
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
