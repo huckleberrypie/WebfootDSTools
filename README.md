@@ -1,6 +1,6 @@
 # Webfoot DS tools
 
-Tools for the files of *Kit Mystery Challenge!* (Nintendo DS, 2008): an add-on for Blender, a viewer for models, converters for textures, and an unpacker for the game's archive. They were made for [Kit Mystery Challenge: Demystified](https://github.com/huckleberrypie/KitMysteryChallengeDemystified), the fan-made port. You need your own copy of the game. No file of it is in here.
+Tools for the files of *Kit Mystery Challenge!* (Nintendo DS, 2008): an add-on for Blender, a viewer for models, converters for textures and music, and an unpacker for the game's archive. They were made for [Kit Mystery Challenge: Demystified](https://github.com/huckleberrypie/KitMysteryChallengeDemystified), the fan-made port. You need your own copy of the game. No file of it is in here.
 
 | Task | Tool |
 |---|---|
@@ -9,12 +9,14 @@ Tools for the files of *Kit Mystery Challenge!* (Nintendo DS, 2008): an add-on f
 | Check models, or print what is in them | `parse_webfoot_model.py` |
 | Turn textures into PNG files | `dstex_to_png.py` |
 | Turn PNG files into textures | `png_to_dstex.py` |
+| Turn an Impulse Tracker module (`.it`) into a song for a mod | `it_to_music.py` |
+| Turn the songs of the game into Impulse Tracker modules | `music_to_it.py` |
 | Unpack `FileSystem.pak` | `unpack_filesystem_pak.py` |
 | List the unpacked files with their checksums | `gen_manifest.py` |
 | List all models of the game | `gen_model_list.py` |
 | Correct the numbers in decompiled Lua scripts | `build_lua_source_tree.py` |
 
-The two converters need Pillow and numpy (`python -m pip install pillow numpy`), the others only Python 3. How to use a tool is in its first lines, or shown with `--help`.
+The two converters for textures need Pillow and numpy (`python -m pip install pillow numpy`), the others only Python 3. How to use a tool is in its first lines, or shown with `--help`.
 
 The port has two programs that do some of this without Python: `kit-extract` unpacks the ROM or the archive, and `kit-dstex` converts textures.
 
@@ -28,7 +30,27 @@ python build_blender_addon.py
 
 The last line writes the add-on for Blender to `output`.
 
-The file formats are described in the folder `docs` of the port: `model-format.md` for models and textures, `filesystem-pak.md` for the archive, `lua-scripts.md` for the scripts.
+## Music for mods
+
+The game plays its songs from notes, ten at a time, in a format close to Impulse Tracker. [OpenMPT](https://openmpt.org) opens MIDI files and most modules, and saves them as `.it`. From there:
+
+```bash
+python it_to_music.py waltz.it path/to/hello_garden -n Hello_Garden_Waltz
+```
+
+This puts the song and its instruments into the mod `hello_garden`, and says what the game cannot play. To write with the game's own trumpets and strings, begin with one of its songs. `ui/sounds.xml` is a file of the port:
+
+```bash
+python music_to_it.py path/to/port/ui/sounds.xml unpacked Menu -o songs
+```
+
+These modules contain sounds of the game, so keep them to yourself. A mod that uses the game's instruments does not contain them, only their numbers.
+
+A mod can also bring recordings as `.ogg` files. They need no tool. How both kinds are used is in the port's `modding-guide.md`, under "Songs of your own".
+
+## File formats
+
+They are described in the folder `docs` of the port: `model-format.md` for models and textures, `sound-format.md` for music, `filesystem-pak.md` for the archive, `lua-scripts.md` for the scripts.
 
 ## Lists
 
@@ -54,7 +76,7 @@ This overwrites the Blender file and the models in that package.
 
 ## Licence
 
-GNU GPL v3 or later, see [LICENSE](LICENSE). It applies to the tools, not to what you make with them: your models and textures are yours.
+GNU GPL v3 or later, see [LICENSE](LICENSE). It applies to the tools, not to what you make with them: your models, textures and songs are yours.
 
 `unpack_filesystem_pak.py` and `webfoot/compression.py` are by irdkwia. They come unchanged from [webfoot-ds-pak](https://github.com/irdkwia/webfoot-ds-pak), where the first one is called `extract_pak.py`, and are under the GNU GPL v3.
 
